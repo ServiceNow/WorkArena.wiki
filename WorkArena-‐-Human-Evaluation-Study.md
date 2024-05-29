@@ -12,7 +12,7 @@ Thank you for agreeing to participate in our study. Before continuing, please fi
 
 Open up a new terminal. Ask the session lead for the **password** and replace it in the following command. Then, run the command to setup the environment:
 ```bash
-pip install --upgrade browsergym-core && \
+pip install --upgrade browsergym-core==0.3.2 && \
 pip install --upgrade https://alexdrouin.com/workarena.zip && \
 playwright install && \
 export SNOW_INSTANCE_URL="https://dev248934.service-now.com/" && \
