@@ -17,7 +17,7 @@ pip install --upgrade https://alexdrouin.com/workarena.zip && \
 playwright install && \
 export SNOW_INSTANCE_URL="https://dev248934.service-now.com/" && \
 export SNOW_INSTANCE_UNAME="admin" && \
-export SNOW_INSTANCE_PWD='' && \
+export SNOW_INSTANCE_PWD='PASSWORD_HERE' && \
 echo "Installation complete."
 ```
 
