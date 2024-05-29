@@ -56,6 +56,7 @@ Now that you've undergone our standardized training, you may start solving tasks
 **Rules** 
 Please help us standardize the study by following these rules:
 * You may use a note-taking app to keep track of any information you need
+* You can use any tool you want to make numerical calculations (e.g., calculator, python interpreter, etc.)
 * You may use multiple tabs, but please use the provided button (+) to open them
 * We will log the time taken to solve the tasks so please make sure to remain focussed as much as possible. If you need a break, kill the program and restart it when ready.
 
