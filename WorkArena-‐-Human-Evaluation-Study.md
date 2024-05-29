@@ -79,6 +79,7 @@ workarena-human-eval --email YOUR_EMAIL --log LASTNAME.log --reset-log --curricu
 **Important Notes:**
 * `YOUR_CURRICULUM_FILE` should point to the curriculum file that was provided by the session lead. This contains the list of tasks assigned to you.
 * Checkpoints are made. You may kill the program at any time and restart from where you left off.
+* It's normal that some tasks are long to load. This is due to database preparation.
 * If, for any reason, the page does not properly or appears to have crashed, please restart the program.
 
 
