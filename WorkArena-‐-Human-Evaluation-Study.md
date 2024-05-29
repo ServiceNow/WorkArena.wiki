@@ -12,14 +12,23 @@ Thank you for agreeing to participate in our study. Before continuing, please fi
 
 Open up a new terminal. Ask the session lead for the **password** and replace it in the following command. Then, run the command to setup the environment:
 ```bash
-python3 -m venv workarena-env && \
-source workarena-env/bin/activate && \
-pip install --upgrade https://alexdrouin.com/browsergym-core.zip && \
-pip install --upgrade https://alexdrouin.com/workarena.zip && \
-playwright install && \
 export SNOW_INSTANCE_URL="https://dev248934.service-now.com/" && \
 export SNOW_INSTANCE_UNAME="admin" && \
 export SNOW_INSTANCE_PWD='PASSWORD_HERE' && \
+mkdir workarena-human-eval && cd workarena-human-eval && \
+if [[ $(uname -m) == 'arm64' ]]; then \
+  curl -Ls https://micro.mamba.pm/api/micromamba/osx-arm64/latest | tar -xvj bin/micromamba; \
+else \
+  curl -Ls https://micro.mamba.pm/api/micromamba/osx-64/latest | tar -xvj bin/micromamba; \
+fi && \
+export MAMBA_ROOT_PREFIX=$(pwd)/micromamba && \
+eval "$(./bin/micromamba shell hook -s posix)" && \
+micromamba env create -n "human-eval" python=3.12 --channel conda-forge -y && \
+micromamba activate human-eval && \
+pip install --upgrade browsergym-core==0.3.4 && \
+pip install --upgrade https://alexdrouin.com/workarena.zip && \
+playwright install && \
+export PATH=$PATH:micromamba/envs/human-eval/bin/ && \
 echo "Installation complete."
 ```
 
