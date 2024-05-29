@@ -12,6 +12,8 @@ Thank you for agreeing to participate in our study. Before continuing, please fi
 
 Open up a new terminal. Ask the session lead for the **password** and replace it in the following command. Then, run the command to setup the environment:
 ```bash
+python3 -m venv workarena-env && \
+source workarena-env/bin/activate && \
 pip install --upgrade browsergym-core==0.3.4 && \
 pip install --upgrade https://alexdrouin.com/workarena.zip && \
 playwright install && \
