@@ -14,7 +14,7 @@ Open up a new terminal. Ask the session lead for the **password** and replace it
 ```bash
 python3 -m venv workarena-env && \
 source workarena-env/bin/activate && \
-pip install --upgrade browsergym-core==0.3.4 && \
+pip install --upgrade https://alexdrouin.com/browsergym-core.zip && \
 pip install --upgrade https://alexdrouin.com/workarena.zip && \
 playwright install && \
 export SNOW_INSTANCE_URL="https://dev248934.service-now.com/" && \
