@@ -43,10 +43,10 @@ If you see something like this, it works. You can kill the program for now (CTRL
 
 ## Step 3: Training: Introductory presentation
 
-Listen to the following presentation, which is meant to bring everyone up to speed on our project, the ServiceNow platform, and our evaluation console.
+Please listen to the following presentation, which is meant to introduce everyone to our project, the ServiceNow platform, and our evaluation console.
 
-**TODO: put talk video**
-<img width="814" alt="image" src="https://github.com/aldro61/workarena-human-eval/assets/2374980/8bd574fa-6cfd-49f2-8468-db7c3e4a9b22">
+
+https://github.com/ServiceNow/WorkArena/assets/2374980/ace29d51-fce0-4e51-b4e8-2bc04f078001
 
 
 
