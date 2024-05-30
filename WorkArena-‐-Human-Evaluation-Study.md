@@ -75,7 +75,7 @@ Please help us standardize the study by following these rules:
 
 Run the following command to start the evaluation tool:
 ```bash
-workarena-human-eval --email YOUR_EMAIL --log LASTNAME.log --curriculum YOUR_CURRICULUM_FILE
+workarena-human-eval --email YOUR_EMAIL --log ~/LASTNAME.log --curriculum YOUR_CURRICULUM_FILE
 ```
 
 **Important Notes:**
@@ -87,4 +87,4 @@ workarena-human-eval --email YOUR_EMAIL --log LASTNAME.log --curriculum YOUR_CUR
 
 ## Step 6: Hand in your results
 
-If you get to this point, thank you so much! We are very grateful for your contribution and will make sure to acknowledge it in the paper. Please send the `LASTNAME.log` file to alexandre.drouin@servicenow.com. You are done!
+If you get to this point, thank you so much! We are very grateful for your contribution and will make sure to acknowledge it in the paper. Please send the `LASTNAME.log` file from your `home` directory to alexandre.drouin@servicenow.com. You are done!
