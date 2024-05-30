@@ -64,6 +64,8 @@ Now, you will spend **15 minutes** experimenting with a real ServiceNow instance
 
 Now that you've undergone our standardized training, you may start solving tasks from the benchmark.
 
+*If you are participating in the May 30, 2024 session, please [get your curriculum file here](https://drive.google.com/drive/folders/132Xe6XlHaJbmTdv32luS2iTk44-c23FR?usp=sharing).
+
 **Rules** 
 Please help us standardize the study by following these rules:
 * You may use a note-taking app to keep track of any information you need
