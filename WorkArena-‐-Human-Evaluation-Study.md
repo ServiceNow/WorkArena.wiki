@@ -73,7 +73,7 @@ Please help us standardize the study by following these rules:
 
 Run the following command to start the evaluation tool:
 ```bash
-workarena-human-eval --email YOUR_EMAIL --log LASTNAME.log --reset-log --curriculum YOUR_CURRICULUM_FILE
+workarena-human-eval --email YOUR_EMAIL --log LASTNAME.log --curriculum YOUR_CURRICULUM_FILE
 ```
 
 **Important Notes:**
