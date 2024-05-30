@@ -12,7 +12,7 @@ Thank you for agreeing to participate in our study. Before continuing, please fi
 
 Open up a new terminal. Ask the session lead for the **password** and replace it in the following command (`PASSWORD_HERE`). Then, run the command to setup the environment:
 ```bash
-export SNOW_INSTANCE_URL="https://dev248934.service-now.com/" && \
+export SNOW_INSTANCE_URL="https://dev253956.service-now.com/" && \
 export SNOW_INSTANCE_UNAME="admin" && \
 export SNOW_INSTANCE_PWD='PASSWORD_HERE' && \
 mkdir workarena-human-eval && cd workarena-human-eval && \
